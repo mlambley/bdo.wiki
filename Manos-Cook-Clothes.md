@@ -1,0 +1,16 @@
+Manos Cook Clothes
+- 15 Indigo Lapis Lazuli
+  - 3 Gem Polisher 
+  - 7 Resplendent Lapiz Lazuli
+    - Grind Rough Lapiz Lazuli. Get them from Akum Rocky Mountain, Drieghan
+- 15 Dawn Fallen Silk
+  - 50 Oil of Storms
+    - 1 Old Tree Bark, 1 Fruit of Abundance, 1 Powder of Time
+    - 1 Tyrant’s Blood
+      - 1 Pure Powder Reagent, 2 Troll, Ogre, Bear or Dinosaur Blood, 1 Trace of Savagery, 1 Monk’s Branch
+  - 50 Silk
+    - Silkworm Cocoon
+- 10 Manos Stone
+  - Jeweler NPC in any city. Each Manos stone costs 5M silver.
+- 10 Fundamentals of Cooking
+  - Quest from Valks or Izaro
