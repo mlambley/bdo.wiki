@@ -22,10 +22,10 @@
 - Keplan gather pine and coal, to Glish gather pine, to Heidel
 - Heidel gather melted iron and coal, to Tarif gather coal, to Alt
 - Alt gather zinc and iron, to Tarif gather zinc, to Heidel
-- Keplan gather cedar, to calpheon gather birch, to Trent
-- Trent gather tin, to Calpheon gather tin, to Heidel
+- Keplan gather cedar, to Trent gather fir cedar tin to Calpheon
+- Calpheon gather tin, to Heidel
 - Heidel gather half melted copper, chopped pine and maple. Maple split Velia/Olvia, pine to Olvia, half copper to Port
 
 Heidel melt iron/copper/tin/zinc, chop maple/ash/pine, maybe melt bronze/steel/brass
 
-Trent chop fir/cedar/birch
+Calpheon chop fir/cedar/birch
