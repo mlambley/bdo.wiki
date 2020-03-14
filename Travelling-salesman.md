@@ -1,9 +1,9 @@
 ### Needs
 - Olvia: Pine and Maple
 - Velia: Ash and Maple
-- Heidel: Copper and Tin
-- Port: Copper and Zinc
-- Trent: Birch, Fir, Cedar
+- Heidel: Copper and Zinc
+- Port: Copper and Tin
+- Calph: Birch, Fir, Cedar
 - Alt: Iron and Coal
 
 ### Has
@@ -24,7 +24,7 @@
 - Alt gather zinc and iron, to Tarif gather zinc, to Heidel
 - Keplan gather cedar, to Trent gather fir cedar tin to Calpheon
 - Calpheon gather tin, to Heidel
-- Heidel gather half melted copper, chopped pine and maple. Maple split Velia/Olvia, pine to Olvia, half copper to Port
+- Heidel gather melted tin, half melted copper, chopped pine and maple. Maple split Velia/Olvia, pine to Olvia, tin/copper to Port
 
 Heidel melt iron/copper/tin/zinc, chop maple/ash/pine, maybe melt bronze/steel/brass
 
