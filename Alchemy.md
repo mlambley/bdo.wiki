@@ -15,11 +15,14 @@ Blood 5: Worm, Lizard, Bat, Kuku
 - Processed Coal, Trace Origin
 - ~~Salt Sugar Sunrise Azalea Weeds~~
 
-## Recipes
+## Basic Recipes
 - Pure powder: 1 Sugar, 1 Silver Aza, 1 Weed, 1 Puri
 - CLR: 1 Salt, 1 Sunrise, 1 Weed, 1 Puri
-- HP and Mana pot: Lara
-- Legendary Beast's Blood: 1 PPR, 2 Lizard Blood, 1 Trace of the Earth, 1 Spirit's Leaf
+
+## Cheap Recipes
+- Clown's Blood: 1 Spirit's Leaf, 1 Powder of Darkness, 1 Clear Liquid Reagent, 2 Blood1
+- Sinner's Blood: 1 Bloody Tree Knot, 1 Powder of Flame, 1 Clear Liquid Reagent, 2 Blood2
+- Elixir of Hemostasis: 1 Pure Powder Reagent, 1 Cloud Mushroom, 1 Ash Sap, 3 Purified Water
 
 ## Imperial
 ### Skilled
