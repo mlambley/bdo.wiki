@@ -1,3 +1,21 @@
+maple x2
+- seclusion, mediah, nth serend, castle ruins
+
+ash
+- bal forest, ehwaz
+
+pine
+- shrine, marie
+
+birch
+- dand, bree
+
+fir
+- treant, phoniel
+
+cedar
+- lumberjack's, oze
+
 According to [this guy](https://www.youtube.com/watch?v=uZLjvwKRnnQ)
 
 Velia
